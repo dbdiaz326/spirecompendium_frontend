@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/spirecompendium_frontend/static/css/main.acf32395.css",
-    "main.js": "/spirecompendium_frontend/static/js/main.b1914d2e.js",
+    "main.css": "/spirecompendium_frontend/static/css/main.d9c926dc.css",
+    "main.js": "/spirecompendium_frontend/static/js/main.f30bec0a.js",
     "static/media/hero-image.png": "/spirecompendium_frontend/static/media/hero-image.f365be6a8ca990c45f5a.png",
     "static/media/defect-hero-image.png": "/spirecompendium_frontend/static/media/defect-hero-image.c1a164fc7ac677c54070.png",
     "static/media/watcher-hero-image.png": "/spirecompendium_frontend/static/media/watcher-hero-image.177a496583b6394eced1.png",
@@ -32,11 +32,11 @@
     "static/media/data-disk-image.png": "/spirecompendium_frontend/static/media/data-disk-image.8b3eb0eee9d9827ca6aa.png",
     "static/media/damaru-image.png": "/spirecompendium_frontend/static/media/damaru-image.b4165f19c343da03db5b.png",
     "index.html": "/spirecompendium_frontend/index.html",
-    "main.acf32395.css.map": "/spirecompendium_frontend/static/css/main.acf32395.css.map",
-    "main.b1914d2e.js.map": "/spirecompendium_frontend/static/js/main.b1914d2e.js.map"
+    "main.d9c926dc.css.map": "/spirecompendium_frontend/static/css/main.d9c926dc.css.map",
+    "main.f30bec0a.js.map": "/spirecompendium_frontend/static/js/main.f30bec0a.js.map"
   },
   "entrypoints": [
-    "static/css/main.acf32395.css",
-    "static/js/main.b1914d2e.js"
+    "static/css/main.d9c926dc.css",
+    "static/js/main.f30bec0a.js"
   ]
 }
