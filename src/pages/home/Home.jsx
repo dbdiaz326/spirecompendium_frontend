@@ -13,6 +13,7 @@ const Home = () => {
     const [heroChoice, setHeroChoice] = useState("");
     const [choosing, setChoosing] = useState(false);
     const [showAddDialog, setShowAddDialog] = useState(false);
+    const [result, setResult] = useState("");
     const navigate = useNavigate();
 
     const openAddDialog = () => {
@@ -25,6 +26,11 @@ const Home = () => {
 
     const addHeroToList = (hero) => {
         setHeroes((heroes)=>[...heroes,hero]);
+    };
+
+    const removeHeroFromList = (id) => {
+        setHeroes((heroes)=>heroes.filter((hero)=>hero._id!==id));
+        setResult("Hero successfully deleted");
     };
 
     //after the page has loaded
@@ -75,16 +81,21 @@ const Home = () => {
                     add_hero_to_list={addHeroToList}
                 />}
 
+                <p className="hero-status">{result}</p>
+
                 <section id="hero-card-section">
                     {heroes.map((hero)=>(
                         <HeroCard
                             key={hero._id}
+                            _id={hero._id}
                             title={hero.name}
                             description={hero.description}
                             emoji={hero.emoji}
                             color={hero.color}
                             link={hero.link}
+                            main_image={hero.main_image}
                             src={`${API_BASE_URL}/images/${hero.main_image}`}
+                            remove_hero_from_list={removeHeroFromList}
                         />
                     ))}
                 </section>

@@ -1,0 +1,48 @@
+#edit-hero-form label {
+    display: block;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+#edit-hero-form input,
+#edit-hero-form textarea,
+#edit-hero-form select {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    background-color: var(--main-color);
+    color: var(--heading-text-color);
+    border: 1px solid #8b573d;
+    border-radius: 5px;
+    font: inherit;
+}
+
+#edit-hero-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+#edit-hero-form input[type="file"] {
+    padding: 8px;
+}
+
+#edit-hero-form #img-prev {
+    max-height: 200px;
+    margin: 0 auto;
+    border-radius: 5px;
+}
+
+#edit-hero-form button {
+    padding: 12px 25px;
+    background-color: var(--accent-text-color);
+    color: var(--main-color);
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#edit-hero-form #status-message {
+    color: var(--heading-text-color);
+    text-align: center;
+}

@@ -1,7 +1,22 @@
 import "./Dialog.css";
-import {NavLink} from "react-router-dom";
+import {useState} from "react";
+import DetailsDialog from "./details_dialog/DetailsDialog";
+import EditDialog from "./edit_dialog/EditDialog";
+import DeleteDialog from "./delete_dialog/DeleteDialog";
 
 const Dialog = (props) => {
+    const [showContent, setShowContent] = useState("details");
+
+    const showEdit = (e) => {
+        e.preventDefault();
+        setShowContent("edit");
+    };
+
+    const showDelete = (e) => {
+        e.preventDefault();
+        setShowContent("delete");
+    };
+
     return (
         <div id="hero-dialog" className="w3-modal">
             <div className="w3-modal-content">
@@ -14,19 +29,35 @@ const Dialog = (props) => {
                     </span>
                 </div>
 
-                <h2>{props.title}</h2>
-                <img src={props.src} alt={props.title} />
-                <p>{props.description}</p>
-                <p className="hero-dialog-emoji">{props.emoji}</p>
-
-                {props.link && (
-                    <NavLink
-                        className="hero-card-link"
-                        to={props.link}
-                        onClick={props.close_dialog}
-                    >
-                        View Deck and Relics →
-                    </NavLink>
+                {showContent === "details" ? (
+                    <DetailsDialog
+                        title={props.title}
+                        description={props.description}
+                        emoji={props.emoji}
+                        link={props.link}
+                        src={props.src}
+                        showEdit={showEdit}
+                        showDelete={showDelete}
+                        close_dialog={props.close_dialog}
+                    />
+                ) : showContent === "edit" ? (
+                    <EditDialog
+                        _id={props._id}
+                        title={props.title}
+                        description={props.description}
+                        emoji={props.emoji}
+                        color={props.color}
+                        main_image={props.main_image}
+                        updateHero={props.updateHero}
+                        closeDialog={props.close_dialog}
+                    />
+                ) : (
+                    <DeleteDialog
+                        _id={props._id}
+                        title={props.title}
+                        hideHero={props.hideHero}
+                        closeDialog={props.close_dialog}
+                    />
                 )}
             </div>
         </div>

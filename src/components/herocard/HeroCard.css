@@ -73,3 +73,11 @@
     font-size: 14px;
     cursor: pointer;
 }
+
+.hero-status {
+    color: var(--heading-text-color);
+}
+
+.hero-status:empty {
+    display: none;
+}
